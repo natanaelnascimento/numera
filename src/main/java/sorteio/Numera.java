@@ -2,7 +2,7 @@ package sorteio;
 
 import java.awt.Component;
 
-public class SorteioDeNumeros {
+public class Numera {
    public static void main(String[] args) {
       JanelaSorteio sorteio = new JanelaSorteio();
       Config config = new Config(sorteio);

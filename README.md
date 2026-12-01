@@ -1,12 +1,12 @@
-# Sorteio de Números
+# Numera
 
-Aplicativo desktop em Java Swing para sortear números de um intervalo sem repetir os resultados. A janela de apresentação pode ocupar uma segunda tela, enquanto a janela de controle permite definir o intervalo, acompanhar os números sorteados, remover um resultado e reiniciar a lista.
+Aplicativo desktop em Java Swing para sortear números de um intervalo sem repetir os resultados. O Numera pode ocupar uma segunda tela, enquanto a janela de controle permite definir o intervalo, acompanhar os números sorteados, remover um resultado e reiniciar a lista.
 
 ## Capturas de tela
 
-![Tela de apresentação aguardando o sorteio](docs/apresentacao.png)
+![Tela do Numera aguardando o sorteio](docs/apresentacao.png)
 
-![Janela de controle do Sorteio de Números](docs/controle.png)
+![Janela de controle do Numera](docs/controle.png)
 
 ## Recursos
 
@@ -20,9 +20,9 @@ Aplicativo desktop em Java Swing para sortear números de um intervalo sem repet
 Use um JDK 17 ou superior e Maven 3.9.
 
     mvn clean package
-    java -jar target/sorteio-de-numeros.jar
+    java -jar target/numera.jar
 
-Em uma IDE Java com suporte a Maven, importe a pasta pelo pom.xml e execute a classe sorteio.SorteioDeNumeros. O aplicativo usa somente a biblioteca Swing incluída no JDK.
+Em uma IDE Java com suporte a Maven, importe a pasta pelo pom.xml e execute a classe sorteio.Numera. O aplicativo usa somente a biblioteca Swing incluída no JDK.
 
 ## Usar uma imagem na tela de apresentação
 

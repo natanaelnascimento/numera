@@ -108,7 +108,7 @@ public class Config extends JFrame {
       this.btnSortear = new JButton();
       this.lblUltimo = new JLabel();
       this.setDefaultCloseOperation(3);
-      this.setTitle("Sorteio de Números");
+      this.setTitle("Numera");
       this.setBackground(new Color(250, 250, 250));
       this.setResizable(false);
       this.inicio.setFont(new Font("Monospaced", 0, 16));
@@ -254,7 +254,7 @@ public class Config extends JFrame {
             this.lblImagemSelecionada.setToolTipText(arquivo.getAbsolutePath());
          } else {
             JOptionPane.showMessageDialog(this, "Não foi possível abrir a imagem selecionada.",
-                    "Sorteio de Números", JOptionPane.ERROR_MESSAGE);
+                    "Numera", JOptionPane.ERROR_MESSAGE);
          }
       }
    }
@@ -295,9 +295,9 @@ public class Config extends JFrame {
 
    private void btnRemoverActionPerformed(ActionEvent evt) {
       if (this.sorteador.vazio()) {
-         JOptionPane.showMessageDialog(this, "Nenhum número disponível!", "Sorteio de Números", 1);
+         JOptionPane.showMessageDialog(this, "Nenhum número disponível!", "Numera", 1);
       } else if (this.lstSorteados.isSelectionEmpty()) {
-         JOptionPane.showMessageDialog(this, "Selecione o número a ser removido!", "Sorteio de Números", 1);
+         JOptionPane.showMessageDialog(this, "Selecione o número a ser removido!", "Numera", 1);
       } else {
          Integer num = (Integer)this.lstSorteados.getSelectedValue();
          this.sorteador.removerNumeroSorteado(num);
@@ -324,7 +324,7 @@ public class Config extends JFrame {
          this.janelaSorteio.mostrar(sorteio);
          this.exibirSorteados();
       } catch (IllegalStateException | IllegalArgumentException e) {
-         JOptionPane.showMessageDialog(this, ((RuntimeException)e).getMessage(), "Sorteio de Números", 1);
+         JOptionPane.showMessageDialog(this, ((RuntimeException)e).getMessage(), "Numera", 1);
       }
 
    }

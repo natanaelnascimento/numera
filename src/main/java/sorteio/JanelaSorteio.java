@@ -44,7 +44,7 @@ public class JanelaSorteio extends JFrame {
    private void initComponents() {
       this.num = new JLabel();
       this.setDefaultCloseOperation(3);
-      this.setTitle("Sorteio de Números");
+      this.setTitle("Numera");
       this.setMinimumSize(new Dimension(800, 600));
       this.setPreferredSize(new Dimension(800, 600));
       this.num.setBackground(new Color(250, 250, 250));

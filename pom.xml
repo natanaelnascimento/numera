@@ -5,10 +5,10 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>dev.natanaelnascimento</groupId>
-    <artifactId>sorteio-de-numeros</artifactId>
+    <artifactId>numera</artifactId>
     <version>1.0.0</version>
-    <name>Sorteio de Números</name>
-    <description>Aplicativo Java Swing para sorteios de números sem repetição.</description>
+    <name>Numera</name>
+    <description>Aplicativo desktop em Java Swing para sortear números de um intervalo sem repetição.</description>
 
     <licenses>
         <license>
@@ -46,7 +46,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>sorteio.SorteioDeNumeros</mainClass>
+                            <mainClass>sorteio.Numera</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
